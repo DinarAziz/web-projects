@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dinar Aziz Al Ghifari</title>
+  <meta name="description" content="Informatics student at Universitas Widyatama. Games, web apps and Flutter apps, self-hosted on serverbaik.my.id.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Dinar Aziz Al Ghifari">
+  <meta property="og:description" content="Games, web apps and Flutter apps, self-hosted on serverbaik.my.id.">
+  <meta property="og:image" content="https://serverbaik.my.id/assets/img/rentgear-deck.webp">
+  <meta property="og:url" content="https://serverbaik.my.id/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/dinar.webp" as="image">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Dinar Aziz Al Ghifari, back to top">dinar<span>.</span></a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="i i-moon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg>
+        <svg class="i i-sun" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <h1 class="hero-name">
+          <span class="line"><span>Dinar Aziz</span></span>
+          <span class="line"><span>Al Ghifari</span></span>
+        </h1>
+        <p class="hero-sub">Informatics student at Universitas Widyatama. I build games, web apps and Flutter apps, and I host them myself.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">See projects
+            <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-right"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:dinaraziz942@gmail.com">
+            <svg class="i" aria-hidden="true"><use href="assets/icons.svg#envelope-simple"/></svg>
+            Email me
+          </a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/img/dinar.webp" width="431" height="431" alt="Portrait of Dinar Aziz Al Ghifari in a white shirt and black tie">
+      </figure>
+    </section>
+
+    <section class="live wrap" id="projects" aria-labelledby="live-title">
+      <div class="section-head">
+        <h2 id="live-title">Running right now</h2>
+        <p>These three are live on subdomains of this site. The whole stack, this page included, runs on a Redmi phone with Termux, nginx and a Cloudflare Tunnel.</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile-main">
+          <a class="tile-media" href="https://rentgear.serverbaik.my.id" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/rentgear-deck.webp" width="1200" height="750" loading="lazy" alt="">
+          </a>
+          <div class="tile-body">
+            <div class="tile-top">
+              <h3>RentGear</h3>
+              <span class="status" data-probe="https://rentgear.serverbaik.my.id/favicon.png">Checking</span>
+            </div>
+            <p>Marketplace for renting hiking and camping gear. Stock is booked per date, so two customers can never rent the same tent for the same weekend. Group project for the PTI course.</p>
+            <ul class="stack" aria-label="Built with"><li>Flutter</li><li>Laravel</li><li>MySQL</li></ul>
+            <div class="tile-links">
+              <a href="https://rentgear.serverbaik.my.id">Open app <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+              <a href="https://rentgear.serverbaik.my.id/presentasi/">Slides <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+              <a href="https://github.com/DinarAziz/rentgear">Code <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile-game tile-arena">
+          <a class="tile-media" href="https://arena.serverbaik.my.id" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/arena.webp" width="960" height="702" loading="lazy" alt="">
+          </a>
+          <div class="tile-body">
+            <div class="tile-top">
+              <h3>Pixel Arena</h3>
+              <span class="status" data-probe="https://arena.serverbaik.my.id/favicon.svg">Checking</span>
+            </div>
+            <p>One-on-one quiz tournament for up to 22 players on their phones. Built to close a Bahasa Indonesia class presentation.</p>
+            <ul class="stack" aria-label="Built with"><li>React</li><li>Socket.IO</li><li>TypeScript</li></ul>
+            <div class="tile-links">
+              <a href="https://arena.serverbaik.my.id">Play <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile-game tile-frontier">
+          <a class="tile-media" href="https://survival.serverbaik.my.id" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/survival.webp" width="960" height="702" loading="lazy" alt="">
+          </a>
+          <div class="tile-body">
+            <div class="tile-top">
+              <h3>Pixel Frontier</h3>
+              <span class="status" data-probe="https://survival.serverbaik.my.id/favicon.svg">Checking</span>
+            </div>
+            <p>Multiplayer survival game for four teams, with 347 questions from seven course modules. Played in class on 23 October 2026.</p>
+            <ul class="stack" aria-label="Built with"><li>React</li><li>Socket.IO</li><li>Vitest</li></ul>
+            <div class="tile-links">
+              <a href="https://survival.serverbaik.my.id">Play <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more">
+        <h3 class="more-title">On GitHub</h3>
+        <ul class="more-list">
+          <li>
+            <a href="https://github.com/DinarAziz/sistem_informasi_akademik">
+              <span class="more-name">SIA Portal</span>
+              <span class="more-desc">Academic information system with separate roles for students, lecturers and admins. Signed session cookies and server-side role checks.</span>
+              <span class="more-stack">Next.js, Prisma, MySQL, Docker</span>
+              <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/DinarAziz/kasir_mini">
+              <span class="more-name">Kasir Mini</span>
+              <span class="more-desc">Offline point-of-sale app for Android with camera barcode scanning and data backup.</span>
+              <span class="more-stack">Flutter, Dart</span>
+              <svg class="i" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="experience wrap" id="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2023 to 2026</p>
+          <div>
+            <h3>Game developer, internship and training</h3>
+            <p class="where">Gamelab Indonesia</p>
+            <ul>
+              <li>Programmed 3D horror and first-person shooter games in Unity (C#): player mechanics, basic enemy pathfinding and interactive levels.</li>
+              <li>Made an educational maths game for the browser with Phaser.</li>
+              <li>Wrote a 2D space shooter from scratch in HTML5 Canvas, with its own game loop, collision detection and physics.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2023 to 2026</p>
+          <div>
+            <h3>Web and mobile developer, school projects</h3>
+            <p class="where">SMK Negeri 4 Padalarang</p>
+            <ul>
+              <li>Built a student attendance web app in PHP and MySQL, and an equipment loan system in Laravel.</li>
+              <li>Built Android and iOS apps with Flutter and React Native that talk to REST APIs.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="skills wrap" aria-labelledby="skills-title">
+      <h2 id="skills-title">What I work with</h2>
+      <div class="skill-groups">
+        <div class="skill-group"><h3>Games</h3><ul><li>Unity (C#)</li><li>Phaser</li><li>HTML5 Canvas</li><li>Construct 3</li><li>Three.js</li></ul></div>
+        <div class="skill-group"><h3>Web</h3><ul><li>Laravel</li><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>REST APIs</li></ul></div>
+        <div class="skill-group"><h3>Mobile</h3><ul><li>Flutter</li><li>React Native</li></ul></div>
+        <div class="skill-group"><h3>Languages</h3><ul><li>C#</li><li>JavaScript</li><li>TypeScript</li><li>PHP</li><li>Dart</li><li>Python</li><li>SQL</li></ul></div>
+        <div class="skill-group"><h3>Data and ops</h3><ul><li>MySQL</li><li>Prisma</li><li>Docker</li><li>Git</li><li>nginx</li></ul></div>
+      </div>
+    </section>
+
+    <section class="certs wrap" id="certificates" aria-labelledby="cert-title">
+      <h2 id="cert-title">Certificates</h2>
+      <p class="certs-lead">Earned during the Gamelab Indonesia training program.</p>
+      <ul class="cert-row">
+        <li class="cert">
+          <svg class="i cert-icon" aria-hidden="true"><use href="assets/icons.svg#certificate"/></svg>
+          <h3>Construct 3</h3>
+          <p>Gamelab Indonesia</p>
+        </li>
+        <li class="cert">
+          <svg class="i cert-icon" aria-hidden="true"><use href="assets/icons.svg#certificate"/></svg>
+          <h3>Phaser</h3>
+          <p>Gamelab Indonesia</p>
+        </li>
+        <li class="cert">
+          <svg class="i cert-icon" aria-hidden="true"><use href="assets/icons.svg#certificate"/></svg>
+          <h3>JavaScript Canvas</h3>
+          <p>Gamelab Indonesia</p>
+        </li>
+        <li class="cert">
+          <svg class="i cert-icon" aria-hidden="true"><use href="assets/icons.svg#certificate"/></svg>
+          <h3>Three.js</h3>
+          <p>Gamelab Indonesia</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="education wrap" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <dl class="edu">
+        <div>
+          <dt>Universitas Widyatama</dt>
+          <dd>Bachelor of Informatics Engineering</dd>
+          <dd class="when">2026 to now</dd>
+        </div>
+        <div>
+          <dt>SMK Negeri 4 Padalarang</dt>
+          <dd>Vocational high school, Oracle Academy program</dd>
+          <dd class="when">2023 to 2026</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Have a project or an internship in mind?</h2>
+      <div class="contact-row">
+        <a class="btn btn-primary btn-lg" href="mailto:dinaraziz942@gmail.com">
+          <svg class="i" aria-hidden="true"><use href="assets/icons.svg#envelope-simple"/></svg>
+          dinaraziz942@gmail.com
+        </a>
+        <button class="btn btn-ghost copy" type="button" data-copy="dinaraziz942@gmail.com" aria-live="polite">
+          <svg class="i i-copy" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg>
+          <svg class="i i-check" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>
+          <span>Copy</span>
+        </button>
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/DinarAziz"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#github-logo"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/dinaraziz"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#linkedin-logo"/></svg>LinkedIn</a></li>
+      </ul>
+      <p class="fine">Padalarang, West Bandung. Served from serverbaik.my.id.</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
