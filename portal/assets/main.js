@@ -44,4 +44,50 @@
       label.textContent = 'Copy failed';
     }
   });
+
+  // Certificate viewer: each card is a plain link to the full image, so it still works without JS.
+  var viewer = document.querySelector('.viewer');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('a.cert'));
+  var vImg = viewer.querySelector('.viewer-img');
+  var vTitle = viewer.querySelector('.viewer-title');
+  var vMeta = viewer.querySelector('.viewer-meta');
+  var vVerify = viewer.querySelector('.viewer-verify');
+  var index = 0;
+  function show(i) {
+    index = (i + cards.length) % cards.length;
+    var c = cards[index];
+    vImg.src = c.getAttribute('href');
+    vImg.alt = c.querySelector('img').alt;
+    vTitle.textContent = c.dataset.title;
+    vMeta.textContent = c.dataset.meta;
+    vVerify.hidden = !c.dataset.verify;
+    if (c.dataset.verify) vVerify.href = c.dataset.verify;
+  }
+  if (viewer.showModal) {
+    cards.forEach(function (c, i) {
+      c.addEventListener('click', function (e) {
+        e.preventDefault();
+        show(i);
+        viewer.showModal();
+      });
+    });
+    viewer.addEventListener('click', function (e) {
+      var step = e.target.closest('[data-step]');
+      if (step) return show(index + Number(step.dataset.step));
+      if (e.target.closest('[data-close]') || e.target === viewer) viewer.close();
+    });
+    viewer.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') show(index + 1);
+      if (e.key === 'ArrowLeft') show(index - 1);
+    });
+    viewer.addEventListener('close', function () { cards[index].focus(); });
+  }
+
+  // The 3D hero loads after the page is idle so it never delays the first paint.
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if (!saveData && document.querySelector('.hero-canvas')) {
+    var load = function () { import('./hero-scene.js').catch(function () {}); };
+    if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 2000 });
+    else setTimeout(load, 600);
+  }
 })();
