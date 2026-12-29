@@ -15,6 +15,8 @@ Committed but **not deployed yet**:
 - Section order now: hero, projects, experience, certificates, skills, education, contact.
   Experience mentions the six Gamelab classes and the Educa Studio PKL (Aug 2025 to Jan 2026, grade A).
 - `deploy/nginx-portal.conf` gained gzip for CSS, JS and SVG.
+- CV download button in the hero (`portal/assets/dinar-aziz-cv.pdf`, version without phone number) and PaperForge
+  in the GitHub list (29 December 2026).
 
 Checked locally in Chrome (desktop and 390px, light and dark): no console errors, no horizontal scroll,
 scene renders, viewer opens and steps. Impeccable detector leftovers judged intentional: image flush in the
